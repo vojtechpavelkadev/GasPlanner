@@ -46,6 +46,11 @@
                   "glob": "**/*.(md|png)",
                   "input": "doc",
                   "output": "assets/doc"
+                },
+                {
+                  "glob": "**/*.(json|png|webp|jpg|jpeg|woff2|ttf)",
+                  "input": "computers",
+                  "output": "assets/computers"
                 }
             ],
             "styles": [

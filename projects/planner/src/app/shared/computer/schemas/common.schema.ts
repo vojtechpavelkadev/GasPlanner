@@ -64,13 +64,6 @@ export const DATA_FIELD_KEYS = [
     'gfLow',
     'gfHigh',
     'timeOfDay',
-    'tankPressure',
-    'gtr',
-    'gf99',
-    'surfGf',
-    'ttsPlus5',
-    'deltaPlus5',
-    'temperature',
 ] as const;
 
 export const FONT_STYLES = ['normal', 'italic'] as const;

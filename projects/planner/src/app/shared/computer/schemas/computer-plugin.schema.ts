@@ -19,10 +19,6 @@ import {
     warningConflictStrategySchema,
 } from './common.schema';
 
-/**
- * Declarative Zod schema for GasPlanner dive computer plugins (plugin.json, schemaVersion 1.0).
- * Acts as the single source of truth for TypeScript types and runtime validation.
- */
 
 export const fontAssetSchema = z.strictObject({
     family: nonEmptyStringSchema(),

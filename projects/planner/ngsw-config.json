@@ -32,8 +32,23 @@
       "updateMode": "prefetch",
       "resources": {
         "files": [
-            "/**/*.(svg|cur|jpg|jpeg|png|apng|webp|avif|gif|otf|ttf|woff|woff2)"
+            "/**/*.(svg|cur|jpg|jpeg|png|apng|webp|avif|gif|otf|ttf|woff|woff2)",
+            "!/assets/computers/**"
         ]
+      }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "computer-plugins",
+      "urls": [
+        "/assets/computers/**"
+      ],
+      "cacheConfig": {
+        "maxSize": 100,
+        "maxAge": "30d",
+        "timeout": "3s",
+        "strategy": "freshness"
       }
     }
   ]
